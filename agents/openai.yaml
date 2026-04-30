@@ -1,0 +1,4 @@
+interface:
+  display_name: "先导课逐字稿"
+  short_description: "根据课程大纲生成可直接拍摄的影棚先导课逐字稿与导演备注"
+  default_prompt: "使用 $pilot-lesson-transcript，把下面这份课程大纲生成一版可直接影棚录制的中文先导课逐字稿。"
